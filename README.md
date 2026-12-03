@@ -61,3 +61,4 @@ Hope you find it useful!
 
 Simon Boyer
 
+**Official status:** Officially Approved for Exponential 6.
